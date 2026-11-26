@@ -33,6 +33,25 @@ test('all 7 skills exist with valid frontmatter', () => {
   }
 });
 
+test('bundled upstream engines, references, and presets exist', () => {
+  const requiredAssets = [
+    'skills/superpowers/modules/brainstorming/SKILL.md',
+    'skills/superpowers/modules/test-driven-development/SKILL.md',
+    'skills/diagram-design/references/style-guide.md',
+    'skills/pixelfx/engine/tools/list.mjs',
+    'skills/pixelfx/engine/docs/CATALOG.md',
+    'skills/pixel-animation/animation-base/ANIMATION_GUIDE.md',
+    'skills/pixel-animation/references/react-postprocessing.md',
+    'skills/video-production/references/librosa-beat-sync.py',
+    'skills/blender-3d/mcp-server/src',
+    'presets/mcp_config.example.json',
+    'assets/banner.svg',
+  ];
+  for (const rel of requiredAssets) {
+    assert.ok(fs.existsSync(path.join(ROOT, rel)), `Missing bundled asset: ${rel}`);
+  }
+});
+
 test('plugin manifests are valid JSON with required metadata', () => {
   for (const rel of ['.antigravity-plugin/plugin.json', '.claude-plugin/plugin.json']) {
     const full = path.join(ROOT, rel);

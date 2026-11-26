@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "blender": {
+      "command": "uvx",
+      "args": ["mcp-for-blender"]
+    },
+    "firecrawl": {
+      "command": "firecrawl-local",
+      "args": ["mcp"]
+    }
+  }
+}
