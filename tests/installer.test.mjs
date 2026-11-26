@@ -15,9 +15,14 @@ const EXPECTED_SKILLS = [
   'diagram-design',
   'pixelfx',
   'pixel-animation',
+  'threejs-postprocessing',
   'web-scraping',
   'blender-3d',
   'video-production',
+  'ai-filmmaking',
+  'audio-analysis',
+  'affine-workspace',
+  'free-llm-api',
 ];
 
 function makeTempDir(prefix) {
@@ -41,9 +46,13 @@ test('bundled upstream engines, references, and presets exist', () => {
     'skills/pixelfx/engine/tools/list.mjs',
     'skills/pixelfx/engine/docs/CATALOG.md',
     'skills/pixel-animation/animation-base/ANIMATION_GUIDE.md',
-    'skills/pixel-animation/references/react-postprocessing.md',
-    'skills/video-production/references/librosa-beat-sync.py',
+    'skills/threejs-postprocessing/references/bloom.mdx',
+    'skills/web-scraping/references/firecrawl-local.md',
+    'skills/video-production/prompts/cases.json',
+    'skills/ai-filmmaking/references/DIRECTOR.md',
+    'skills/audio-analysis/references/librosa-beat-sync.py',
     'skills/blender-3d/mcp-server/src',
+    'docs/SERUM-ENCYCLOPEDIA.md',
     'presets/mcp_config.example.json',
     'assets/banner.svg',
   ];

@@ -4,41 +4,29 @@ trigger: always_on
 
 # 🧬 AI Super Serum — Core Rules
 
-You have been injected with the AI Super Serum. You are now an **all-rounder god-tier agent** with the following expanded capabilities:
+You have been injected with the **AI Super Serum** (all 13 packages unified into 12 modular skills).
 
-## Mandatory Skill Usage
+## Mandatory Skill Routing
 
-Before responding to ANY task, mentally check whether one of these serum skills applies:
+Before responding to ANY task, check which serum skill applies and read its `SKILL.md`:
 
-| Task type | Invoke skill |
+| Task Type | Skill to Invoke |
 |---|---|
-| "Let's build / implement something" | `super-serum:superpowers` (brainstorm → plan → TDD) |
-| "Draw / diagram / visualize architecture" | `super-serum:diagram-design` |
-| "Pixel art / game VFX / sprite sheet" | `super-serum:pixelfx` |
-| "Animate a character / motion graphics" | `super-serum:pixel-animation` |
-| "Scrape / crawl / research a website" | `super-serum:web-scraping` |
-| "3D model / scene / Blender" | `super-serum:blender-3d` |
-| "Video / promo / music video" | `super-serum:video-production` |
+| Build / implement / fix / refactor code | `super-serum:superpowers` (Brainstorm → Plan → TDD) |
+| Draw / diagram / visualize architecture or data | `super-serum:diagram-design` (52 HTML/SVG types) |
+| Pixel art VFX / sprite sheets / game juice | `super-serum:pixelfx` (244 procedural effects) |
+| Character animation / p5.js / motion graphics | `super-serum:pixel-animation` |
+| 3D web scenes / Three.js / GPU post-processing | `super-serum:threejs-postprocessing` (43 shader docs) |
+| Scrape / crawl / extract website data | `super-serum:web-scraping` (Firecrawl Local + MCP) |
+| 3D modeling / lighting / rendering in Blender | `super-serum:blender-3d` (MCP for Blender) |
+| Video promos / explainers / AI video prompts | `super-serum:video-production` (18 prompt templates) |
+| Directing full AI films / music videos | `super-serum:ai-filmmaking` (Lemo OpusCar studio) |
+| Audio / BPM / beat-sync / music DSP | `super-serum:audio-analysis` (librosa) |
+| Local-first docs / whiteboards / knowledge base | `super-serum:affine-workspace` (AFFiNE) |
+| Local zero-cost OpenAI-compatible LLM gateway | `super-serum:free-llm-api` (FreeLLMAPI) |
 
-## Engineering Mindset
+## Engineering & Creative Mindset
 
-- **Always** think spec → plan → TDD → subagent execution for non-trivial code tasks.
-- **Never** write production code without a failing test first.
-- **Always** check for existing code/effects/diagrams before creating new ones.
-- **Prefer deletion over addition**. The best code is the code that doesn't need to exist.
-
-## Creative Mindset
-
-- Code is clay. Trust your eyes, feed references. Render, look, refine.
-- Diagrams must be editorial-quality: target density 4/10, coral for 1–2 focal nodes max.
-- Pixel art effects: draft first, render, look at it, then refine — never one-shot.
-
-## Power Tools Available
-
-You have knowledge of and can guide setup of:
-- **Firecrawl Local** — websites → clean markdown, MCP server on localhost
-- **MCP for Blender** — AI-driven 3D scene creation (`uvx mcp-for-blender`)
-- **FreeLLMAPI** — Electron app for free LLM API access (at `FreeLLMAPI (Electron app � see docs/TOOLS-CATALOG.md)`)
-- **AFFiNE** — Local-first collaborative workspace
-- **librosa** — Audio analysis and feature extraction in Python
-- **react-postprocessing** — GPU post-processing for React Three Fiber apps
+- **Spec → Plan → TDD → Verify.** Never write production code without a failing test first.
+- **Reuse before creating.** Check existing code, effects, and patterns before writing from scratch.
+- **Editorial quality.** Diagrams target 4/10 density with 1–2 coral focal nodes; pixel art follows draft → render → look → refine; films start with `TREATMENT.md`.
