@@ -1,0 +1,30 @@
+{
+  "name": "super-serum",
+  "displayName": "AI Super Serum",
+  "version": "1.0.0",
+  "description": "All-rounder skill & rule pack for AI coding agents: Superpowers TDD engineering, 52-type HTML/SVG diagrams, 244 pixel art VFX, p5.js animation, Firecrawl web intelligence, Blender 3D MCP, and AI video production.",
+  "category": "Developer Tools",
+  "keywords": [
+    "superpowers",
+    "tdd",
+    "engineering",
+    "diagrams",
+    "pixel-art",
+    "vfx",
+    "animation",
+    "blender",
+    "mcp",
+    "firecrawl",
+    "web-scraping",
+    "video",
+    "antigravity",
+    "claude-code",
+    "cursor",
+    "gemini"
+  ],
+  "author": {
+    "name": "Siddiq",
+    "url": "https://github.com/siddiquddin"
+  },
+  "license": "MIT"
+}
